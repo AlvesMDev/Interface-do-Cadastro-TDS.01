@@ -7,7 +7,7 @@ A aplicação foi desenvolvida em **C# utilizando Windows Forms**, com campos de
 
 ## 🖥️ Demonstração do Sistema
 
-![Tela de Cadastro de Produtos](imagens/cdtCadastroDeProduto.png)
+![Tela de Cadastro de Produtos](/cdtCadastroDeProduto.png)
 
 ## ⚙️ Funcionalidades
 
